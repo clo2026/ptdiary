@@ -1,0 +1,18 @@
+# AWS & Credentials
+aws.txt
+keyfile/
+*.pem
+*.key
+.env
+
+# Editor & Local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+node_modules/
+
+# Local reference materials
+자료수집/
+Apps_plan/
+앱개발계획서.md
